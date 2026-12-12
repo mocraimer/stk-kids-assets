@@ -1,0 +1,73 @@
+<scene>
+  <track model="road.spm" x="0" y="0" z="0">
+    <static-object model="plaza.spm" xyz="0 0 0" hpr="0 0 0" scale="1 1 1" />
+  </track>
+  <sun xyz="-105 120 -70" sun-diffuse="255 194 153" ambient="145 129 189" fog="false" />
+  <sky-box texture="crown.jpg crown.jpg candy.jpg candy.jpg candy.jpg candy.jpg" sh-texture="blue_sky_ibl.jpg blue_sky_ibl.jpg blue_sky_ibl.jpg blue_sky_ibl.jpg blue_sky_ibl.jpg blue_sky_ibl.jpg" />
+  <default-start karts-per-row="2" forwards-distance="4" sidewards-distance="5" upwards-distance="1.5" />
+  <object id="orbit" type="animation" xyz="0 0 0" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="orbit.spm" skeletal-animation="false" />
+  <object id="island" type="animation" xyz="0 0 0" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="island.spm" skeletal-animation="false" />
+  <object id="light0" type="animation" xyz="-34 5.7 1.46" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="lamp0.spm" skeletal-animation="false" />
+  <object id="light1" type="animation" xyz="-34 3.5 1.46" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="lamp1.spm" skeletal-animation="false" />
+  <object id="light2" type="animation" xyz="-34 4.6 1.46" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="lamp2.spm" skeletal-animation="false" />
+  <object id="box0" type="animation" xyz="-9 0 37" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="parcel.spm" skeletal-animation="false" />
+  <object id="box1" type="animation" xyz="-6 0 37" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="parcel.spm" skeletal-animation="false" />
+  <object id="box2" type="animation" xyz="-3 0 37" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="parcel.spm" skeletal-animation="false" />
+  <object id="box3" type="animation" xyz="0 0 37" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="parcel.spm" skeletal-animation="false" />
+  <object id="box4" type="animation" xyz="3 0 37" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="parcel.spm" skeletal-animation="false" />
+  <object id="box5" type="animation" xyz="6 0 37" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="parcel.spm" skeletal-animation="false" />
+  <object id="box6" type="animation" xyz="-9 0 41" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="parcel.spm" skeletal-animation="false" />
+  <object id="box7" type="animation" xyz="-6 0 41" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="parcel.spm" skeletal-animation="false" />
+  <object id="box8" type="animation" xyz="-3 0 41" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="parcel.spm" skeletal-animation="false" />
+  <object id="box9" type="animation" xyz="0 0 41" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="parcel.spm" skeletal-animation="false" />
+  <object id="box10" type="animation" xyz="3 0 41" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="parcel.spm" skeletal-animation="false" />
+  <object id="box11" type="animation" xyz="6 0 41" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="parcel.spm" skeletal-animation="false" />
+  <particle-emitter kind="gfx_bubble_a.xml" id="wash-37" xyz="-37 0.15 10" h="0" />
+  <particle-emitter kind="gfx_bubble_a.xml" id="wash-35" xyz="-35 0.15 10" h="0" />
+  <particle-emitter kind="gfx_bubble_a.xml" id="wash-33" xyz="-33 0.15 10" h="0" />
+  <particle-emitter kind="gfx_bubble_a.xml" id="wash-31" xyz="-31 0.15 10" h="0" />
+  <start x="0" y="1.5" z="-29" h="0" />
+  <start x="-6" y="1.5" z="-19" h="0" />
+  <start x="6" y="1.5" z="-19" h="0" />
+  <start x="-10" y="1.5" z="-19" h="0" />
+  <start x="10" y="1.5" z="-19" h="0" />
+  <start x="-14" y="1.5" z="-19" h="0" />
+  <start x="14" y="1.5" z="-19" h="0" />
+  <start x="-18" y="1.5" z="-19" h="0" />
+  <object id="palms" type="animation" xyz="0 0 0" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="palms.spm" skeletal-animation="false" />
+  <object id="bulbs" type="animation" xyz="0 0 0" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="bulbs.spm" skeletal-animation="false" />
+  <object id="pier" type="animation" xyz="0 0 0" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="pier.spm" skeletal-animation="false" />
+  <object id="wheel" type="animation" xyz="-36 20 70" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="wheel.spm" skeletal-animation="false" />
+  <object id="pod0" type="animation" xyz="-19.0 20.0 70" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="pod0.spm" skeletal-animation="false" />
+  <object id="pod1" type="animation" xyz="-21.27756813566454 28.5 70" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="pod1.spm" skeletal-animation="false" />
+  <object id="pod2" type="animation" xyz="-27.5 34.722431864335455 70" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="pod2.spm" skeletal-animation="false" />
+  <object id="pod3" type="animation" xyz="-36.0 37.0 70" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="pod3.spm" skeletal-animation="false" />
+  <object id="pod4" type="animation" xyz="-44.5 34.72243186433546 70" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="pod4.spm" skeletal-animation="false" />
+  <object id="pod5" type="animation" xyz="-50.72243186433546 28.5 70" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="pod5.spm" skeletal-animation="false" />
+  <object id="pod6" type="animation" xyz="-53.0 20.000000000000004 70" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="pod6.spm" skeletal-animation="false" />
+  <object id="pod7" type="animation" xyz="-50.72243186433546 11.500000000000005 70" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="pod7.spm" skeletal-animation="false" />
+  <object id="pod8" type="animation" xyz="-44.50000000000001 5.2775681356645485 70" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="pod8.spm" skeletal-animation="false" />
+  <object id="pod9" type="animation" xyz="-36.0 3.0 70" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="pod9.spm" skeletal-animation="false" />
+  <object id="pod10" type="animation" xyz="-27.5 5.277568135664543 70" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="pod10.spm" skeletal-animation="false" />
+  <object id="pod11" type="animation" xyz="-21.27756813566455 11.499999999999993 70" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="pod11.spm" skeletal-animation="false" />
+  <object id="airship" type="animation" xyz="34 21 53" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="airship.spm" skeletal-animation="false" />
+  <object id="marquee" type="animation" xyz="0 0 0" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="marquee.spm" skeletal-animation="false" />
+  <object id="sign" type="animation" xyz="0 0 0" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="sign.spm" skeletal-animation="false" />
+  <object id="warp" type="animation" xyz="0 0 0" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="warp.spm" skeletal-animation="false" />
+  <object id="ring0" type="animation" xyz="0 1.85 -11" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="medal.spm" skeletal-animation="false" />
+  <object id="ring1" type="animation" xyz="12 1.85 28" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="medal.spm" skeletal-animation="false" />
+  <object id="ring2" type="animation" xyz="-34 1.85 28" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="medal.spm" skeletal-animation="false" />
+  <object id="ring3" type="animation" xyz="-34 1.85 -25" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="medal.spm" skeletal-animation="false" />
+  <object id="ring4" type="animation" xyz="36 1.85 -3" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="medal.spm" skeletal-animation="false" />
+  <object id="ring5" type="animation" xyz="44 1.85 40" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="medal.spm" skeletal-animation="false" />
+  <object id="launch" type="animation" xyz="0 0 0" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="launch.spm" skeletal-animation="false" />
+  <object id="orbitbulbs" type="animation" xyz="0 0 0" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="orbitbulbs.spm" skeletal-animation="false" />
+  <object id="pulse0" type="animation" xyz="0 -8 0" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="pulse.spm" skeletal-animation="false" />
+  <object id="pulse1" type="animation" xyz="0 -8 0" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="pulse.spm" skeletal-animation="false" />
+  <object id="pulse2" type="animation" xyz="0 -8 0" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="pulse.spm" skeletal-animation="false" />
+  <object id="pulse3" type="animation" xyz="0 -8 0" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="pulse.spm" skeletal-animation="false" />
+  <object id="pulse4" type="animation" xyz="0 -8 0" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="pulse.spm" skeletal-animation="false" />
+  <object id="pulse5" type="animation" xyz="0 -8 0" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="pulse.spm" skeletal-animation="false" />
+  <object id="pulse6" type="animation" xyz="0 -8 0" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="pulse.spm" skeletal-animation="false" />
+  <object id="pulse7" type="animation" xyz="0 -8 0" hpr="0 0 0" scale="1 1 1" interaction="ghost" model="pulse.spm" skeletal-animation="false" />
+</scene>
